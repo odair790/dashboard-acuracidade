@@ -1,5 +1,5 @@
 {
-  "geradoEm": "2026-11-27T12:15:11-03:00",
+  "geradoEm": "2026-11-30T07:32:38-03:00",
   "fonte": "Planilha Google 'Diarização 2026' · aba Novembro",
   "mes": "Novembro 2026",
   "dias": [
@@ -8,8 +8,8 @@
       "dia": "dom",
       "metaFat": 3062247.5720999995,
       "metaPed": 14402,
-      "rlzFat": 5382898.499999999,
-      "rlzPed": 17359,
+      "rlzFat": 5382284.38,
+      "rlzPed": 17355,
       "atg": 175.8,
       "campanhas": [
         "Abertura campanha BF 4 Combos",
@@ -27,8 +27,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 791,
-          "rlzFat": 121703.27
+          "rlzPed": 787,
+          "rlzFat": 121089.15
         },
         {
           "nome": "Shopee",
@@ -57,8 +57,8 @@
       "dia": "seg",
       "metaFat": 1143371.4840375015,
       "metaPed": 5743,
-      "rlzFat": 1787223.7900000003,
-      "rlzPed": 7059,
+      "rlzFat": 1786766.4400000002,
+      "rlzPed": 7057,
       "atg": 156.3,
       "campanhas": [
         "Abertura campanha BF 4 Combos",
@@ -71,12 +71,12 @@
         {
           "nome": "Ybera.com",
           "rlzPed": 5065,
-          "rlzFat": 1427089.38
+          "rlzFat": 1426989.38
         },
         {
           "nome": "TikTok",
-          "rlzPed": 834,
-          "rlzFat": 135527.32
+          "rlzPed": 832,
+          "rlzFat": 135169.97
         },
         {
           "nome": "Shopee",
@@ -105,9 +105,9 @@
       "dia": "ter",
       "metaFat": 804281.9410808833,
       "metaPed": 4341,
-      "rlzFat": 762012.26,
-      "rlzPed": 3340,
-      "atg": 94.7,
+      "rlzFat": 760918.52,
+      "rlzPed": 3337,
+      "atg": 94.6,
       "campanhas": [
         "Continuação progressiva 1kg",
         "Campanha TikTok 11.11 + Cupom",
@@ -116,13 +116,13 @@
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 1522,
-          "rlzFat": 436863.5
+          "rlzPed": 1521,
+          "rlzFat": 436216.9
         },
         {
           "nome": "TikTok",
-          "rlzPed": 637,
-          "rlzFat": 103834.88
+          "rlzPed": 635,
+          "rlzFat": 103387.74
         },
         {
           "nome": "Shopee",
@@ -151,13 +151,13 @@
       "dia": "qua",
       "metaFat": 804281.9410808833,
       "metaPed": 4341,
-      "rlzFat": 1076108.0899999999,
-      "rlzPed": 3877,
+      "rlzFat": 1076480.3199999998,
+      "rlzPed": 3878,
       "atg": 133.8,
       "campanhas": [
         "Continuação progressiva 1kg",
         "Campanha TikTok 11.11 + Cupom",
-        "19967.75"
+        "20927.75"
       ],
       "canais": [
         {
@@ -167,8 +167,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 1027,
-          "rlzFat": 158772.72
+          "rlzPed": 1025,
+          "rlzFat": 158284.85
         },
         {
           "nome": "Shopee",
@@ -177,8 +177,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1000,
-          "rlzFat": 159979.24
+          "rlzPed": 999,
+          "rlzFat": 159879.34
         },
         {
           "nome": "PRO",
@@ -187,8 +187,8 @@
         },
         {
           "nome": "Loja Interna",
-          "rlzPed": 376,
-          "rlzFat": 314443.35
+          "rlzPed": 380,
+          "rlzFat": 315403.35
         }
       ]
     },
@@ -197,26 +197,26 @@
       "dia": "qui",
       "metaFat": 6816950.611749999,
       "metaPed": 31716,
-      "rlzFat": 5427792.210000001,
-      "rlzPed": 22496,
+      "rlzFat": 5427269.29,
+      "rlzPed": 22493,
       "atg": 79.6,
       "campanhas": [
         "Abertura 12hrs Campanha prog e pos + LIVE 19hrs + Continuação progressiva 1kg",
         "Campanha TikTok 11.11 + Cupom",
-        "36510.89",
+        "37470.89",
         "CAMPANHA PROGRESSIVA E PÓS-PROGRESSIVA INICIO 12H",
         "LIVE 19H show"
       ],
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 19598,
-          "rlzFat": 4895427.42
+          "rlzPed": 19599,
+          "rlzFat": 4895536.69
         },
         {
           "nome": "TikTok",
-          "rlzPed": 1011,
-          "rlzFat": 160453.11
+          "rlzPed": 1004,
+          "rlzFat": 159060.82
         },
         {
           "nome": "Shopee",
@@ -225,8 +225,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1321,
-          "rlzFat": 210561.19
+          "rlzPed": 1320,
+          "rlzFat": 210361.29
         },
         {
           "nome": "PRO",
@@ -235,8 +235,8 @@
         },
         {
           "nome": "Loja Interna",
-          "rlzPed": 313,
-          "rlzFat": 82898.29
+          "rlzPed": 317,
+          "rlzFat": 83858.29
         }
       ]
     },
@@ -245,8 +245,8 @@
       "dia": "sex",
       "metaFat": 1481756.7681617662,
       "metaPed": 7651,
-      "rlzFat": 1953075.1799999997,
-      "rlzPed": 10477,
+      "rlzFat": 1952300.54,
+      "rlzPed": 10472,
       "atg": 131.8,
       "campanhas": [
         "Continuação produtos abertos 12hrs + progressiva 1kg",
@@ -256,13 +256,13 @@
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 4609,
-          "rlzFat": 1121468.2
+          "rlzPed": 4608,
+          "rlzFat": 1121258.3
         },
         {
           "nome": "TikTok",
-          "rlzPed": 1779,
-          "rlzFat": 236004.71
+          "rlzPed": 1775,
+          "rlzFat": 235439.97
         },
         {
           "nome": "Shopee",
@@ -291,8 +291,8 @@
       "dia": "sáb",
       "metaFat": 890912.6170808831,
       "metaPed": 4872,
-      "rlzFat": 1131918.52,
-      "rlzPed": 6459,
+      "rlzFat": 1131257.36,
+      "rlzPed": 6455,
       "atg": 127.0,
       "campanhas": [
         "Continuação produtos abertos 12hrs + progressiva 1kg",
@@ -308,8 +308,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 2439,
-          "rlzFat": 339230.38
+          "rlzPed": 2436,
+          "rlzFat": 338948.72
         },
         {
           "nome": "Shopee",
@@ -318,8 +318,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1290,
-          "rlzFat": 195164.81
+          "rlzPed": 1289,
+          "rlzFat": 194785.31
         },
         {
           "nome": "PRO",
@@ -338,9 +338,9 @@
       "dia": "dom",
       "metaFat": 1061699.4321213246,
       "metaPed": 5431,
-      "rlzFat": 2776145.96,
-      "rlzPed": 13025,
-      "atg": 261.5,
+      "rlzFat": 2775579.2399999998,
+      "rlzPed": 13022,
+      "atg": 261.4,
       "campanhas": [
         "Oferta Relampago CP 147,90 + Continuação progressiva 1kg",
         "Campanha TikTok 11.11 + Cupom",
@@ -350,8 +350,8 @@
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 10276,
-          "rlzFat": 2325684.91
+          "rlzPed": 10274,
+          "rlzFat": 2325285.21
         },
         {
           "nome": "TikTok",
@@ -365,8 +365,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1246,
-          "rlzFat": 190186.67
+          "rlzPed": 1245,
+          "rlzFat": 190019.65
         },
         {
           "nome": "PRO",
@@ -385,9 +385,9 @@
       "dia": "seg",
       "metaFat": 1068326.1821213246,
       "metaPed": 5475,
-      "rlzFat": 972867.0100000001,
-      "rlzPed": 4825,
-      "atg": 91.1,
+      "rlzFat": 970912.73,
+      "rlzPed": 4815,
+      "atg": 90.9,
       "campanhas": [
         "Fim CP 147,90 + fim progressiva 1kg",
         "Campanha TikTok 11.11 + Cupom",
@@ -400,13 +400,13 @@
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 2571,
-          "rlzFat": 624942.07
+          "rlzPed": 2570,
+          "rlzFat": 624843.0
         },
         {
           "nome": "TikTok",
-          "rlzPed": 815,
-          "rlzFat": 112214.35
+          "rlzPed": 809,
+          "rlzFat": 111050.84
         },
         {
           "nome": "Shopee",
@@ -415,8 +415,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1133,
-          "rlzFat": 178357.53
+          "rlzPed": 1130,
+          "rlzFat": 177665.83
         },
         {
           "nome": "PRO",
@@ -435,8 +435,8 @@
       "dia": "ter",
       "metaFat": 6649490.882930155,
       "metaPed": 31311,
-      "rlzFat": 5872774.58,
-      "rlzPed": 26001,
+      "rlzFat": 5872461.62,
+      "rlzPed": 25999,
       "atg": 88.3,
       "campanhas": [
         "Live abertura 19hrs",
@@ -462,8 +462,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1410,
-          "rlzFat": 193274.53
+          "rlzPed": 1408,
+          "rlzFat": 192961.57
         },
         {
           "nome": "PRO",
@@ -482,9 +482,9 @@
       "dia": "qua",
       "metaFat": 1773554.85625,
       "metaPed": 10196,
-      "rlzFat": 2142875.05,
-      "rlzPed": 12140,
-      "atg": 120.8,
+      "rlzFat": 2141186.99,
+      "rlzPed": 12127,
+      "atg": 120.7,
       "campanhas": [
         "Continuação produtos live até 23.59hrs - abertura kitvip 12hrs",
         "Spike Day 11.11",
@@ -496,13 +496,13 @@
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 4060,
-          "rlzFat": 1047227.6
+          "rlzPed": 4056,
+          "rlzFat": 1046575.12
         },
         {
           "nome": "TikTok",
-          "rlzPed": 2570,
-          "rlzFat": 382390.07
+          "rlzPed": 2563,
+          "rlzFat": 381519.29
         },
         {
           "nome": "Shopee",
@@ -511,8 +511,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 4971,
-          "rlzFat": 583939.98
+          "rlzPed": 4969,
+          "rlzFat": 583775.18
         },
         {
           "nome": "PRO",
@@ -531,8 +531,8 @@
       "dia": "qui",
       "metaFat": 848854.3355808832,
       "metaPed": 4639,
-      "rlzFat": 653881.03,
-      "rlzPed": 3775,
+      "rlzFat": 653533.9600000001,
+      "rlzPed": 3772,
       "atg": 77.0,
       "campanhas": [
         "Kit Vip",
@@ -547,8 +547,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 470,
-          "rlzFat": 73051.83
+          "rlzPed": 468,
+          "rlzFat": 72787.2
         },
         {
           "nome": "Shopee",
@@ -557,8 +557,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1876,
-          "rlzFat": 220914.22
+          "rlzPed": 1875,
+          "rlzFat": 220831.78
         },
         {
           "nome": "PRO",
@@ -577,9 +577,9 @@
       "dia": "sex",
       "metaFat": 763793.5355808832,
       "metaPed": 3978,
-      "rlzFat": 471738.53,
-      "rlzPed": 2580,
-      "atg": 61.8,
+      "rlzFat": 471213.72,
+      "rlzPed": 2577,
+      "atg": 61.7,
       "campanhas": [
         "Kit Vip",
         "Ciclos de ofertas",
@@ -593,8 +593,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 456,
-          "rlzFat": 72962.15
+          "rlzPed": 454,
+          "rlzFat": 72670.94
         },
         {
           "nome": "Shopee",
@@ -603,8 +603,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1046,
-          "rlzFat": 143922.41
+          "rlzPed": 1045,
+          "rlzFat": 143688.81
         },
         {
           "nome": "PRO",
@@ -623,9 +623,9 @@
       "dia": "sáb",
       "metaFat": 2263342.0959499995,
       "metaPed": 10690,
-      "rlzFat": 1897441.74,
+      "rlzFat": 1897850.25,
       "rlzPed": 10499,
-      "atg": 83.8,
+      "atg": 83.9,
       "campanhas": [
         "Abertura 12hrs Campanha Shampoo Day R$69,90 + Mascara Protect R$19,90",
         "Ciclos de ofertas",
@@ -635,8 +635,8 @@
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 8576,
-          "rlzFat": 1606355.81
+          "rlzPed": 8577,
+          "rlzFat": 1606858.84
         },
         {
           "nome": "TikTok",
@@ -650,8 +650,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1145,
-          "rlzFat": 158945.23
+          "rlzPed": 1144,
+          "rlzFat": 158850.71
         },
         {
           "nome": "PRO",
@@ -670,8 +670,8 @@
       "dia": "dom",
       "metaFat": 1058943.69725,
       "metaPed": 5237,
-      "rlzFat": 672801.9299999999,
-      "rlzPed": 4412,
+      "rlzFat": 672626.08,
+      "rlzPed": 4411,
       "atg": 63.5,
       "campanhas": [
         "Fim 12hrs Campanha Shampoo Day R$69,90 + Mascara Protect R$19,90",
@@ -697,8 +697,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1212,
-          "rlzFat": 161608.8
+          "rlzPed": 1211,
+          "rlzFat": 161432.95
         },
         {
           "nome": "PRO",
@@ -717,9 +717,9 @@
       "dia": "seg",
       "metaFat": 952122.022,
       "metaPed": 5410,
-      "rlzFat": 598191.9500000001,
-      "rlzPed": 3779,
-      "atg": 62.8,
+      "rlzFat": 597467.76,
+      "rlzPed": 3775,
+      "atg": 62.7,
       "campanhas": [
         "Kit Vip",
         "Incentivo maior via cupom",
@@ -735,8 +735,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 1495,
-          "rlzFat": 197170.54
+          "rlzPed": 1492,
+          "rlzFat": 196565.07
         },
         {
           "nome": "Shopee",
@@ -745,8 +745,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1320,
-          "rlzFat": 174458.99
+          "rlzPed": 1319,
+          "rlzFat": 174340.27
         },
         {
           "nome": "PRO",
@@ -765,25 +765,25 @@
       "dia": "ter",
       "metaFat": 1866593.5397426493,
       "metaPed": 9009,
-      "rlzFat": 1790219.8800000001,
-      "rlzPed": 6991,
+      "rlzFat": 1789412.67,
+      "rlzPed": 6986,
       "atg": 95.9,
       "campanhas": [
         "Desconto Progressivo 15/25/35%",
         "Ciclos de ofertas",
-        "45599.88",
+        "45839.88",
         "CAMPANHA RELÂMPAGO DE OFERTAS INICIO 18H"
       ],
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 4683,
-          "rlzFat": 1413080.29
+          "rlzPed": 4682,
+          "rlzFat": 1412772.49
         },
         {
           "nome": "TikTok",
-          "rlzPed": 731,
-          "rlzFat": 123864.25
+          "rlzPed": 729,
+          "rlzFat": 123506.62
         },
         {
           "nome": "Shopee",
@@ -792,8 +792,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1189,
-          "rlzFat": 172340.57
+          "rlzPed": 1186,
+          "rlzFat": 171958.79
         },
         {
           "nome": "PRO",
@@ -802,8 +802,8 @@
         },
         {
           "nome": "Loja Interna",
-          "rlzPed": 299,
-          "rlzFat": 48466.58
+          "rlzPed": 300,
+          "rlzFat": 48706.58
         }
       ]
     },
@@ -812,9 +812,9 @@
       "dia": "qua",
       "metaFat": 822816.7245808832,
       "metaPed": 4372,
-      "rlzFat": 1094186.4900000002,
-      "rlzPed": 4868,
-      "atg": 133.0,
+      "rlzFat": 1093742.03,
+      "rlzPed": 4865,
+      "atg": 132.9,
       "campanhas": [
         "Desconto Progressivo 15/25/35%",
         "Ciclos de ofertas",
@@ -829,8 +829,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 629,
-          "rlzFat": 102260.54
+          "rlzPed": 626,
+          "rlzFat": 101816.08
         },
         {
           "nome": "Shopee",
@@ -859,9 +859,9 @@
       "dia": "qui",
       "metaFat": 807763.5000808832,
       "metaPed": 4271,
-      "rlzFat": 425583.9500000001,
-      "rlzPed": 2613,
-      "atg": 52.7,
+      "rlzFat": 425279.79,
+      "rlzPed": 2611,
+      "atg": 52.6,
       "campanhas": [
         "Kit Vip",
         "Ciclos de ofertas",
@@ -876,8 +876,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 619,
-          "rlzFat": 98746.33
+          "rlzPed": 617,
+          "rlzFat": 98442.17
         },
         {
           "nome": "Shopee",
@@ -906,8 +906,8 @@
       "dia": "sex",
       "metaFat": 6599965.997430155,
       "metaPed": 30888,
-      "rlzFat": 5999706.210000002,
-      "rlzPed": 24569,
+      "rlzFat": 5999134.410000001,
+      "rlzPed": 24566,
       "atg": 90.9,
       "campanhas": [
         "Live abertura 12hrs",
@@ -923,8 +923,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 1325,
-          "rlzFat": 195031.78
+          "rlzPed": 1323,
+          "rlzFat": 194655.99
         },
         {
           "nome": "Shopee",
@@ -933,8 +933,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1168,
-          "rlzFat": 161567.65
+          "rlzPed": 1167,
+          "rlzFat": 161371.64
         },
         {
           "nome": "PRO",
@@ -953,8 +953,8 @@
       "dia": "sáb",
       "metaFat": 1162119.9497500001,
       "metaPed": 5756,
-      "rlzFat": 913663.2300000001,
-      "rlzPed": 4740,
+      "rlzFat": 913180.21,
+      "rlzPed": 4737,
       "atg": 78.6,
       "campanhas": [
         "Continuação das ofertas da live + Cápsulas Potão",
@@ -969,8 +969,8 @@
         },
         {
           "nome": "TikTok",
-          "rlzPed": 1013,
-          "rlzFat": 123192.57
+          "rlzPed": 1012,
+          "rlzFat": 123022.74
         },
         {
           "nome": "Shopee",
@@ -979,8 +979,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 821,
-          "rlzFat": 114586.25
+          "rlzPed": 819,
+          "rlzFat": 114273.06
         },
         {
           "nome": "PRO",
@@ -999,8 +999,8 @@
       "dia": "dom",
       "metaFat": 757784.3665808832,
       "metaPed": 3938,
-      "rlzFat": 662585.3899999999,
-      "rlzPed": 3328,
+      "rlzFat": 662517.08,
+      "rlzPed": 3327,
       "atg": 87.4,
       "campanhas": [
         "Continuação das ofertas da live + Cápsulas Potão",
@@ -1025,8 +1025,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 788,
-          "rlzFat": 110824.96
+          "rlzPed": 787,
+          "rlzFat": 110756.65
         },
         {
           "nome": "PRO",
@@ -1045,8 +1045,8 @@
       "dia": "seg",
       "metaFat": 813802.9810808832,
       "metaPed": 4312,
-      "rlzFat": 773546.1000000001,
-      "rlzPed": 4397,
+      "rlzFat": 772796.3800000001,
+      "rlzPed": 4391,
       "atg": 95.0,
       "campanhas": [
         "Cápsulas Potão 149,90 a partir das 18hrs + progressiva 500g 149,90",
@@ -1073,8 +1073,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1126,
-          "rlzFat": 156344.56
+          "rlzPed": 1120,
+          "rlzFat": 155594.84
         },
         {
           "nome": "PRO",
@@ -1093,8 +1093,8 @@
       "dia": "ter",
       "metaFat": 2487503.5215000003,
       "metaPed": 12152,
-      "rlzFat": 2119174.93,
-      "rlzPed": 10922,
+      "rlzFat": 2118239.23,
+      "rlzPed": 10914,
       "atg": 85.2,
       "campanhas": [
         "Cont. Cápsulas Potão 149,90 a partir das 18hrs + progressiva 500g 149,90 + abertura campanha 2 saches + Frasco até 23;59hrs",
@@ -1107,13 +1107,13 @@
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 7009,
-          "rlzFat": 1543409.98
+          "rlzPed": 7008,
+          "rlzFat": 1543250.18
         },
         {
           "nome": "TikTok",
-          "rlzPed": 1382,
-          "rlzFat": 183496.04
+          "rlzPed": 1383,
+          "rlzFat": 183658.56
         },
         {
           "nome": "Shopee",
@@ -1122,8 +1122,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1730,
-          "rlzFat": 245971.99
+          "rlzPed": 1722,
+          "rlzFat": 245033.57
         },
         {
           "nome": "PRO",
@@ -1142,9 +1142,9 @@
       "dia": "qua",
       "metaFat": 926552.9245808832,
       "metaPed": 5157,
-      "rlzFat": 1868626.9400000002,
-      "rlzPed": 9716,
-      "atg": 201.7,
+      "rlzFat": 1862265.0,
+      "rlzPed": 9663,
+      "atg": 201.0,
       "campanhas": [
         "Abrir o kit prog 1kg + shampoo + mascara R$ 399,90",
         "Black TikTok + Ciclo",
@@ -1155,13 +1155,13 @@
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 5930,
-          "rlzFat": 1359048.44
+          "rlzPed": 5938,
+          "rlzFat": 1360306.83
         },
         {
           "nome": "TikTok",
-          "rlzPed": 1376,
-          "rlzFat": 174787.89
+          "rlzPed": 1341,
+          "rlzFat": 170363.76
         },
         {
           "nome": "Shopee",
@@ -1170,8 +1170,8 @@
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 1879,
-          "rlzFat": 237767.07
+          "rlzPed": 1853,
+          "rlzFat": 234570.87
         },
         {
           "nome": "PRO",
@@ -1190,9 +1190,9 @@
       "dia": "qui",
       "metaFat": 9949445.444875013,
       "metaPed": 47162,
-      "rlzFat": 5427524.36,
-      "rlzPed": 26522,
-      "atg": 54.5,
+      "rlzFat": 5393187.5200000005,
+      "rlzPed": 26293,
+      "atg": 54.2,
       "campanhas": [
         "Live BF + Lançamentos 19hrs",
         "Pré Spike Black",
@@ -1202,23 +1202,28 @@
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 19069,
-          "rlzFat": 4399321.53
+          "rlzPed": 19072,
+          "rlzFat": 4398964.51
         },
         {
           "nome": "TikTok",
-          "rlzPed": 3210,
-          "rlzFat": 408317.42
+          "rlzPed": 3159,
+          "rlzFat": 400875.34
+        },
+        {
+          "nome": "Shopee",
+          "rlzPed": 16,
+          "rlzFat": 2490.64
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 2361,
-          "rlzFat": 309689.92
+          "rlzPed": 2164,
+          "rlzFat": 280751.54
         },
         {
           "nome": "PRO",
           "rlzPed": 335,
-          "rlzFat": 75752.36
+          "rlzFat": 75662.36
         },
         {
           "nome": "Loja Interna",
@@ -1232,40 +1237,45 @@
       "dia": "sex",
       "metaFat": 3102555.3498235326,
       "metaPed": 16509,
-      "rlzFat": 119571.92,
-      "rlzPed": 725,
-      "atg": 3.9,
+      "rlzFat": 2184593.69,
+      "rlzPed": 12768,
+      "atg": 70.4,
       "campanhas": [
         "Continuação produtos da Live",
         "Spike Day Black",
-        "3491.6",
+        "76670.91",
         "AS OFERTA DA LIVE (lançamentos) encerram 23h59"
       ],
       "canais": [
         {
           "nome": "Ybera.com",
-          "rlzPed": 337,
-          "rlzFat": 70727.78
+          "rlzPed": 6247,
+          "rlzFat": 1276257.86
         },
         {
           "nome": "TikTok",
-          "rlzPed": 107,
-          "rlzFat": 14355.58
+          "rlzPed": 2795,
+          "rlzFat": 382038.29
+        },
+        {
+          "nome": "Shopee",
+          "rlzPed": 19,
+          "rlzFat": 2325.84
         },
         {
           "nome": "Mktplace",
-          "rlzPed": 263,
-          "rlzFat": 30494.62
+          "rlzPed": 3099,
+          "rlzFat": 410084.63
         },
         {
           "nome": "PRO",
-          "rlzPed": 3,
-          "rlzFat": 502.34
+          "rlzPed": 99,
+          "rlzFat": 28545.26
         },
         {
           "nome": "Loja Interna",
-          "rlzPed": 15,
-          "rlzFat": 3491.6
+          "rlzPed": 509,
+          "rlzFat": 85341.81
         }
       ]
     },
@@ -1274,43 +1284,123 @@
       "dia": "sáb",
       "metaFat": 2017334.6007426493,
       "metaPed": 10108,
-      "rlzFat": null,
-      "rlzPed": null,
-      "atg": null,
+      "rlzFat": 1773796.3,
+      "rlzPed": 10139,
+      "atg": 87.9,
       "campanhas": [
         "Continuação produtos da Live",
-        "Ressaca Black"
+        "Ressaca Black",
+        "35221.59"
       ],
-      "canais": []
+      "canais": [
+        {
+          "nome": "Ybera.com",
+          "rlzPed": 5250,
+          "rlzFat": 1120369.75
+        },
+        {
+          "nome": "TikTok",
+          "rlzPed": 2520,
+          "rlzFat": 328173.93
+        },
+        {
+          "nome": "Shopee",
+          "rlzPed": 3,
+          "rlzFat": 329.86
+        },
+        {
+          "nome": "Mktplace",
+          "rlzPed": 2005,
+          "rlzFat": 254341.75
+        },
+        {
+          "nome": "PRO",
+          "rlzPed": 127,
+          "rlzFat": 33862.62
+        },
+        {
+          "nome": "Loja Interna",
+          "rlzPed": 234,
+          "rlzFat": 36718.39
+        }
+      ]
     },
     {
       "data": "29/11",
       "dia": "dom",
       "metaFat": 1164722.8976213248,
       "metaPed": 6117,
-      "rlzFat": null,
-      "rlzPed": null,
-      "atg": null,
+      "rlzFat": 1841526.57,
+      "rlzPed": 10397,
+      "atg": 158.1,
       "campanhas": [
         "Continuação produtos da Live",
-        "Black TikTok + Incentivo via cupom"
+        "Black TikTok + Incentivo via cupom",
+        "38167.18"
       ],
-      "canais": []
+      "canais": [
+        {
+          "nome": "Ybera.com",
+          "rlzPed": 6161,
+          "rlzFat": 1316381.0
+        },
+        {
+          "nome": "TikTok",
+          "rlzPed": 2066,
+          "rlzFat": 227901.26
+        },
+        {
+          "nome": "Mktplace",
+          "rlzPed": 1836,
+          "rlzFat": 226906.49
+        },
+        {
+          "nome": "PRO",
+          "rlzPed": 109,
+          "rlzFat": 31105.04
+        },
+        {
+          "nome": "Loja Interna",
+          "rlzPed": 225,
+          "rlzFat": 39232.78
+        }
+      ]
     },
     {
       "data": "30/11",
       "dia": "seg",
       "metaFat": 1326410.4576213246,
       "metaPed": 7382,
-      "rlzFat": null,
-      "rlzPed": null,
-      "atg": null,
+      "rlzFat": 116422.28,
+      "rlzPed": 630,
+      "atg": 8.8,
       "campanhas": [
         "Continuação produtos da Live",
         "Comeback de todas as ofertas",
         "FIM DA 3º CAMPANHA DE OPORTUNIDADE ENCERRA 23h59"
       ],
-      "canais": []
+      "canais": [
+        {
+          "nome": "Ybera.com",
+          "rlzPed": 319,
+          "rlzFat": 82525.55
+        },
+        {
+          "nome": "TikTok",
+          "rlzPed": 182,
+          "rlzFat": 11897.6
+        },
+        {
+          "nome": "Mktplace",
+          "rlzPed": 118,
+          "rlzFat": 11948.54
+        },
+        {
+          "nome": "PRO",
+          "rlzPed": 11,
+          "rlzFat": 10050.59
+        }
+      ]
     }
   ],
   "campanhas": [
@@ -1335,7 +1425,7 @@
         "08/11",
         "09/11"
       ],
-      "atgMedio": 139.07
+      "atgMedio": 139.02
     },
     {
       "nome": "38476.06",
@@ -1392,17 +1482,17 @@
         "03/11",
         "04/11"
       ],
-      "atgMedio": 114.25
+      "atgMedio": 114.2
     },
     {
       "nome": "31121.22",
       "dias": [
         "03/11"
       ],
-      "atgMedio": 94.7
+      "atgMedio": 94.6
     },
     {
-      "nome": "19967.75",
+      "nome": "20927.75",
       "dias": [
         "04/11"
       ],
@@ -1416,7 +1506,7 @@
       "atgMedio": 79.6
     },
     {
-      "nome": "36510.89",
+      "nome": "37470.89",
       "dias": [
         "05/11"
       ],
@@ -1470,63 +1560,63 @@
       "dias": [
         "08/11"
       ],
-      "atgMedio": 261.5
+      "atgMedio": 261.4
     },
     {
       "nome": "28434.18",
       "dias": [
         "08/11"
       ],
-      "atgMedio": 261.5
+      "atgMedio": 261.4
     },
     {
       "nome": "CAMPANHA 1 DOS MIX DE PRODUTOS INICIO 12H",
       "dias": [
         "08/11"
       ],
-      "atgMedio": 261.5
+      "atgMedio": 261.4
     },
     {
       "nome": "Fim CP 147,90 + fim progressiva 1kg",
       "dias": [
         "09/11"
       ],
-      "atgMedio": 91.1
+      "atgMedio": 90.9
     },
     {
       "nome": "27562.08",
       "dias": [
         "09/11"
       ],
-      "atgMedio": 91.1
+      "atgMedio": 90.9
     },
     {
       "nome": "Fim CAMPANHA 1 DOS MIX DE PRODUTOS ENCERRA 12h",
       "dias": [
         "09/11"
       ],
-      "atgMedio": 91.1
+      "atgMedio": 90.9
     },
     {
       "nome": "FIM DA 1º CAMPANHA DE OPORTUNIDADE ENCERRA 23h59",
       "dias": [
         "09/11"
       ],
-      "atgMedio": 91.1
+      "atgMedio": 90.9
     },
     {
       "nome": "FIM DA DISCOVERY E GENOMA, ÀS 12H (YBERA PRO)",
       "dias": [
         "09/11"
       ],
-      "atgMedio": 91.1
+      "atgMedio": 90.9
     },
     {
       "nome": "INICIA AO MEIO DIA, BOTULÍNICA E TERRA COCO (YBERA PRO)",
       "dias": [
         "09/11"
       ],
-      "atgMedio": 91.1
+      "atgMedio": 90.9
     },
     {
       "nome": "Live abertura 19hrs",
@@ -1561,42 +1651,42 @@
       "dias": [
         "11/11"
       ],
-      "atgMedio": 120.8
+      "atgMedio": 120.7
     },
     {
       "nome": "Spike Day 11.11",
       "dias": [
         "11/11"
       ],
-      "atgMedio": 120.8
+      "atgMedio": 120.7
     },
     {
       "nome": "32457.11",
       "dias": [
         "11/11"
       ],
-      "atgMedio": 120.8
+      "atgMedio": 120.7
     },
     {
       "nome": "INICIO 2º CAMPANHA DE OPORTUNIDADE INICIO 12H",
       "dias": [
         "11/11"
       ],
-      "atgMedio": 120.8
+      "atgMedio": 120.7
     },
     {
       "nome": "INICIA AO MEIO DIA, Compra 4 Fashion Gold 1kg ganha um secador 220V (YBERA PRO)",
       "dias": [
         "11/11"
       ],
-      "atgMedio": 120.8
+      "atgMedio": 120.7
     },
     {
       "nome": "FIM DAS OFERTAS DE LIVE ENCERRA 22h",
       "dias": [
         "11/11"
       ],
-      "atgMedio": 120.8
+      "atgMedio": 120.7
     },
     {
       "nome": "Kit Vip",
@@ -1606,7 +1696,7 @@
         "16/11",
         "19/11"
       ],
-      "atgMedio": 63.58
+      "atgMedio": 63.5
     },
     {
       "nome": "Ciclos de ofertas",
@@ -1622,7 +1712,7 @@
         "22/11",
         "23/11"
       ],
-      "atgMedio": 82.87
+      "atgMedio": 82.85
     },
     {
       "nome": "28160.45",
@@ -1636,28 +1726,28 @@
       "dias": [
         "13/11"
       ],
-      "atgMedio": 61.8
+      "atgMedio": 61.7
     },
     {
       "nome": "Abertura 12hrs Campanha Shampoo Day R$69,90 + Mascara Protect R$19,90",
       "dias": [
         "14/11"
       ],
-      "atgMedio": 83.8
+      "atgMedio": 83.9
     },
     {
       "nome": "31143.41",
       "dias": [
         "14/11"
       ],
-      "atgMedio": 83.8
+      "atgMedio": 83.9
     },
     {
       "nome": "CAMPANHA RELÂMPAGO DIA DO SHAMPOO INICIO 12H",
       "dias": [
         "14/11"
       ],
-      "atgMedio": 83.8
+      "atgMedio": 83.9
     },
     {
       "nome": "Fim 12hrs Campanha Shampoo Day R$69,90 + Mascara Protect R$19,90",
@@ -1686,28 +1776,28 @@
         "16/11",
         "20/11"
       ],
-      "atgMedio": 76.85
+      "atgMedio": 76.8
     },
     {
       "nome": "27213.32",
       "dias": [
         "16/11"
       ],
-      "atgMedio": 62.8
+      "atgMedio": 62.7
     },
     {
       "nome": "FIM DA BOTULÍNICA E TERRA COCO 12H (YBERA PRO)",
       "dias": [
         "16/11"
       ],
-      "atgMedio": 62.8
+      "atgMedio": 62.7
     },
     {
       "nome": "INICIA 12H KERAFIVE22 E BLACK DIVA (YBERA PRO)",
       "dias": [
         "16/11"
       ],
-      "atgMedio": 62.8
+      "atgMedio": 62.7
     },
     {
       "nome": "Desconto Progressivo 15/25/35%",
@@ -1715,10 +1805,10 @@
         "17/11",
         "18/11"
       ],
-      "atgMedio": 114.45
+      "atgMedio": 114.4
     },
     {
-      "nome": "45599.88",
+      "nome": "45839.88",
       "dias": [
         "17/11"
       ],
@@ -1736,28 +1826,28 @@
       "dias": [
         "18/11"
       ],
-      "atgMedio": 133.0
+      "atgMedio": 132.9
     },
     {
       "nome": "CAMPANHA RELÂMPAGO DE OFERTAS ENCERRA 18H",
       "dias": [
         "18/11"
       ],
-      "atgMedio": 133.0
+      "atgMedio": 132.9
     },
     {
       "nome": "62169.58",
       "dias": [
         "19/11"
       ],
-      "atgMedio": 52.7
+      "atgMedio": 52.6
     },
     {
       "nome": "FIM DA 2º CAMPANHA DE OPORTUNIDADE ENCERRA 23h59",
       "dias": [
         "19/11"
       ],
-      "atgMedio": 52.7
+      "atgMedio": 52.6
     },
     {
       "nome": "Live abertura 12hrs",
@@ -1877,63 +1967,63 @@
       "dias": [
         "25/11"
       ],
-      "atgMedio": 201.7
+      "atgMedio": 201.0
     },
     {
       "nome": "Black TikTok + Ciclo",
       "dias": [
         "25/11"
       ],
-      "atgMedio": 201.7
+      "atgMedio": 201.0
     },
     {
       "nome": "52476.79",
       "dias": [
         "25/11"
       ],
-      "atgMedio": 201.7
+      "atgMedio": 201.0
     },
     {
       "nome": "CAMPANHA RELÂMPAGO 2 SACHES + FRASCO ENCERRA 18H",
       "dias": [
         "25/11"
       ],
-      "atgMedio": 201.7
+      "atgMedio": 201.0
     },
     {
       "nome": "CAMPANHA RETORNO DAS PROGRESSIVAS INICIO 18H",
       "dias": [
         "25/11"
       ],
-      "atgMedio": 201.7
+      "atgMedio": 201.0
     },
     {
       "nome": "Live BF + Lançamentos 19hrs",
       "dias": [
         "26/11"
       ],
-      "atgMedio": 54.5
+      "atgMedio": 54.2
     },
     {
       "nome": "Pré Spike Black",
       "dias": [
         "26/11"
       ],
-      "atgMedio": 54.5
+      "atgMedio": 54.2
     },
     {
       "nome": "228672.43",
       "dias": [
         "26/11"
       ],
-      "atgMedio": 54.5
+      "atgMedio": 54.2
     },
     {
       "nome": "LIVE 19H show + shop Lançamentos",
       "dias": [
         "26/11"
       ],
-      "atgMedio": 54.5
+      "atgMedio": 54.2
     },
     {
       "nome": "Continuação produtos da Live",
@@ -1943,63 +2033,77 @@
         "29/11",
         "30/11"
       ],
-      "atgMedio": 3.9
+      "atgMedio": 81.3
     },
     {
       "nome": "Spike Day Black",
       "dias": [
         "27/11"
       ],
-      "atgMedio": 3.9
+      "atgMedio": 70.4
     },
     {
-      "nome": "3491.6",
+      "nome": "76670.91",
       "dias": [
         "27/11"
       ],
-      "atgMedio": 3.9
+      "atgMedio": 70.4
     },
     {
       "nome": "AS OFERTA DA LIVE (lançamentos) encerram 23h59",
       "dias": [
         "27/11"
       ],
-      "atgMedio": 3.9
+      "atgMedio": 70.4
     },
     {
       "nome": "Ressaca Black",
       "dias": [
         "28/11"
       ],
-      "atgMedio": null
+      "atgMedio": 87.9
+    },
+    {
+      "nome": "35221.59",
+      "dias": [
+        "28/11"
+      ],
+      "atgMedio": 87.9
     },
     {
       "nome": "Black TikTok + Incentivo via cupom",
       "dias": [
         "29/11"
       ],
-      "atgMedio": null
+      "atgMedio": 158.1
+    },
+    {
+      "nome": "38167.18",
+      "dias": [
+        "29/11"
+      ],
+      "atgMedio": 158.1
     },
     {
       "nome": "Comeback de todas as ofertas",
       "dias": [
         "30/11"
       ],
-      "atgMedio": null
+      "atgMedio": 8.8
     },
     {
       "nome": "FIM DA 3º CAMPANHA DE OPORTUNIDADE ENCERRA 23h59",
       "dias": [
         "30/11"
       ],
-      "atgMedio": null
+      "atgMedio": 8.8
     }
   ],
   "totais": {
     "metaFat": 65249302.23,
     "metaPed": 322566,
-    "rlzFat": 54774135.73,
-    "rlzPed": 251494,
-    "atg": 78.0
+    "rlzFat": 60516202.36,
+    "rlzPed": 284331,
+    "atg": 88.1
   }
 }
