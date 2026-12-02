@@ -65,7 +65,7 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
     <h1>Posição de Estoque</h1>
     <p>Saldo consolidado por filial · GYP / YBERA</p>
   </div>
-  <div class="header-ts">Última atualização<strong>01/12/2026 09:40</strong></div>
+  <div class="header-ts">Última atualização<strong>02/12/2026 07:29</strong></div>
 </header>
 <div class="app-shell">
 <aside class="sidebar">
@@ -80,13 +80,13 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
     
     <div class="card filial-card">
       <div class="filial-card-titulo">YBERAGROUP® FILIAL 1</div>
-      <div class="filial-card-valor">R$ 4.516.914,33</div>
+      <div class="filial-card-valor">R$ 4.505.954,61</div>
       <div class="filial-card-legenda">Posição de Estoque · ERP</div>
     </div>
     
     <div class="card filial-card">
       <div class="filial-card-titulo">YBERAGROUP® FILIAL 3</div>
-      <div class="filial-card-valor">R$ 2.249.765,11</div>
+      <div class="filial-card-valor">R$ 2.248.203,74</div>
       <div class="filial-card-legenda">Posição de Estoque · ERP</div>
     </div>
   </div>
@@ -112,6 +112,11 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
         </thead>
         <tbody>
         <tr>
+          <td>Dia 02</td>
+          <td class="num">R$ 4.505.954,61</td>
+          <td class="num">07:29</td>
+        </tr>
+        <tr>
           <td>Dia 01</td>
           <td class="num">R$ 4.516.914,33</td>
           <td class="num">09:40</td>
@@ -130,6 +135,11 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
         </thead>
         <tbody>
         <tr>
+          <td>Dia 02</td>
+          <td class="num">R$ 2.248.203,74</td>
+          <td class="num">07:29</td>
+        </tr>
+        <tr>
           <td>Dia 01</td>
           <td class="num">R$ 2.249.765,11</td>
           <td class="num">09:40</td>
@@ -143,7 +153,7 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
 </div>
 <script>
 (function(){
-  const HIST = {"f1": {"1": {"valor": 4516914.33, "hora": "09:40"}}, "f3": {"1": {"valor": 2249765.11, "hora": "09:40"}}};
+  const HIST = {"f1": {"1": {"valor": 4516914.33, "hora": "09:40"}, "2": {"valor": 4505954.61, "hora": "07:29"}}, "f3": {"1": {"valor": 2249765.11, "hora": "09:40"}, "2": {"valor": 2248203.74, "hora": "07:29"}}};
   const DIAS = Array.from({length:31}, (_, i) => String(i + 1).padStart(2, '0'));
 
   function buildSerie(raw) {
