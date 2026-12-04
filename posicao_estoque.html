@@ -65,7 +65,7 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
     <h1>Posição de Estoque</h1>
     <p>Saldo consolidado por filial · GYP / YBERA</p>
   </div>
-  <div class="header-ts">Última atualização<strong>03/12/2026 13:20</strong></div>
+  <div class="header-ts">Última atualização<strong>04/12/2026 08:02</strong></div>
 </header>
 <div class="app-shell">
 <aside class="sidebar">
@@ -80,13 +80,13 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
     
     <div class="card filial-card">
       <div class="filial-card-titulo">YBERAGROUP® FILIAL 1</div>
-      <div class="filial-card-valor">R$ 4.152.261,06</div>
+      <div class="filial-card-valor">R$ 4.116.719,13</div>
       <div class="filial-card-legenda">Posição de Estoque · ERP</div>
     </div>
     
     <div class="card filial-card">
       <div class="filial-card-titulo">YBERAGROUP® FILIAL 3</div>
-      <div class="filial-card-valor">R$ 2.102.761,24</div>
+      <div class="filial-card-valor">R$ 1.998.080,98</div>
       <div class="filial-card-legenda">Posição de Estoque · ERP</div>
     </div>
   </div>
@@ -111,6 +111,11 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
           <tr><th>Dia</th><th class="num">Valor ERP</th><th class="num">Última atualização</th></tr>
         </thead>
         <tbody>
+        <tr>
+          <td>Dia 04</td>
+          <td class="num">R$ 4.116.719,13</td>
+          <td class="num">08:02</td>
+        </tr>
         <tr>
           <td>Dia 03</td>
           <td class="num">R$ 4.152.261,06</td>
@@ -140,6 +145,11 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
         </thead>
         <tbody>
         <tr>
+          <td>Dia 04</td>
+          <td class="num">R$ 1.998.080,98</td>
+          <td class="num">08:02</td>
+        </tr>
+        <tr>
           <td>Dia 03</td>
           <td class="num">R$ 2.102.761,24</td>
           <td class="num">13:20</td>
@@ -163,7 +173,7 @@ h3 { font-size:11px; font-weight:700; color:var(--muted); text-transform:upperca
 </div>
 <script>
 (function(){
-  const HIST = {"f1": {"1": {"valor": 4516914.33, "hora": "09:40"}, "2": {"valor": 4505954.61, "hora": "09:00"}, "3": {"valor": 4152261.06, "hora": "13:20"}}, "f3": {"1": {"valor": 2249765.11, "hora": "09:40"}, "2": {"valor": 2248203.74, "hora": "09:00"}, "3": {"valor": 2102761.24, "hora": "13:20"}}};
+  const HIST = {"f1": {"1": {"valor": 4516914.33, "hora": "09:40"}, "2": {"valor": 4505954.61, "hora": "09:00"}, "3": {"valor": 4152261.06, "hora": "13:20"}, "4": {"valor": 4116719.13, "hora": "08:02"}}, "f3": {"1": {"valor": 2249765.11, "hora": "09:40"}, "2": {"valor": 2248203.74, "hora": "09:00"}, "3": {"valor": 2102761.24, "hora": "13:20"}, "4": {"valor": 1998080.98, "hora": "08:02"}}};
   const DIAS = Array.from({length:31}, (_, i) => String(i + 1).padStart(2, '0'));
 
   function buildSerie(raw) {
